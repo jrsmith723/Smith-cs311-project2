@@ -23,6 +23,12 @@ From the project folder:
 python -m unittest -v TestPathfinder.py
 python RunCampus.py
 ```
+NOTE: I had to use "py" instead of "python" to run this on my computer.
+
+```sh
+py -m unittest -v TestPathfinder.py
+py RunCampus.py
+```
 
 The simulator runs the tests and 10 schedules. After all checks pass, enter your own USI username to generate the Final Token.
 
